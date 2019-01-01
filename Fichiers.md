@@ -1,4 +1,3 @@
-# Fichiers
 ## src/csa2.py
 
 Implémentation de CSA, traitement des requêtes, affichage du résultat, mesure du temps d'exécution.
